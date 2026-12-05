@@ -20,7 +20,7 @@ body{
     font-size: 1.6rem;
     line-height: 1.5;
     letter-spacing: 0.5px;
-    background-color: rgb(200, 200, 200);
+    background-color: rgb(233, 230, 230);
 }
 
 :root{
@@ -35,6 +35,8 @@ body{
 }
 
 /* General typography */
+
+
 
 h1 {
     font-size: 6rem;

@@ -29,14 +29,14 @@
 </head>
 
 <body>
-    <header><!-- 1.parent container -->
+    <header class="main-header "><!-- 1.parent container -->
         <nav class="Component "><!-- 2.component -->
-            <div class="container container-fluid px-4"><!-- 3.component container -->
+            <div class="container-fluid px-4"><!-- 3.component container -->
                 <div class="row text-center"><!-- 4.Row -->
                     <div class="col-12"><!-- 5.column -->
                         <div id="offerCarousel" class="carousel slide carousel-fade text-center" data-bs-ride="carousel" data-bs-interval="3000"><!-- 6.sub-column -->
                             
-                            <div class="carousel-inner">
+                            <div class="carousel-inner py-1">
             
                                 <div class="carousel-item active">
                                     Free returns on all orders <i class="fa-solid fa-plus"></i>
@@ -57,39 +57,36 @@
 
                         </div>
                     </div>
-
-
                 </div>
-            </div>
             </div>
         </nav>
 
-        <nav class=" navbar bg-light"><!-- 2.component -->
-            <div class="container container-fluid px-4"><!-- 3.component container -->
-                <div class="row align-items-center w-100"><!-- 4.Row 1-->
+        <nav class=" navbar bg-transparent m-5"><!-- 2.component -->
+            <div class="container-fluid px-4  "><!-- 3.component container -->
+                <div class="row align-items-center justify-content-between w-100"><!-- 4.Row 1-->
                     <div class=" col-auto"><!-- 5.column 1-->
                         <div class="columbianavBarBox"><!-- 6.sub-column 1-->
-                            <figure class="navbar-brand">
+                            <figure class="navbar-brand fs-1">
                                 <img src="./assets/Columbia_Sportswear_idNdvh8Lx-_1.svg" alt="columbian logo" width="160" class="img-fluid">
                                  
                             </figure>
                         </div>
                     </div>
-                    <div class="col"><!-- 5.column -->
-                        <div class="navlistBox"><!-- 6.sub-column -->
-                            <ul class="navbar-nav flex-row justify-content-end align-items-center gap-3" style="list-style: none;">
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">New & Trending</a></li>
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">Men</a></li>
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">Women</a></li>
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">Kids</a></li>
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">Shoes</a></li>
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">Bags & Accessories</a></li>
-                                        <li class="nav-item"><a class="nav-link text-primary" href="#">Gift Ideas</a></li>
-                                        <li class="nav-item"><a class="nav-link text-danger" href="#">Outlet</a></li>
-                                        <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">Explore</a></li>
-                                        <li class="nav-item"><i class="fa-solid fa-magnifying-glass"></i></li>
-                                        <li class="nav-item"><i class="fa-regular fa-user"></i></li>
-                                        <li class="nav-item"><i class="fa-solid fa-bag-shopping"></i></li>
+                    <div class="col d-flex justify-content-end"><!-- 5.column -->
+                        <div class="navlistBox bg-light rounded-3 shadow-sm px-3 py-3 "><!-- 6.sub-column -->
+                            <ul class="navbar-nav flex-row align-items-center gap-2 " style="list-style: none;">
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">New & Trending</a></li>
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">Men</a></li>
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">Women</a></li>
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">Kids</a></li>
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">Shoes</a></li>
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">Bags & Accessories</a></li>
+                                        <li class="nav-item"><a class="nav-link text-primary fw-bold px-3" href="#">Gift Ideas</a></li>
+                                        <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Outlet</a></li>
+                                        <li class="nav-item"><a class="nav-link text-dark fw-bold px-3" href="#">Explore</a></li>
+                                        <li class="nav-item"><i class="nav-link fa-solid fa-magnifying-glass px-3 fs-3"></i></li>
+                                        <li class="nav-item"><i class="nav-link fa-regular fa-user px-3 fs-3"></i></li>
+                                        <li class="nav-item"><i class="nav-link fa-solid fa-bag-shopping px-3 fs-3"></i></li>
 
                             </ul>
                             <!-- <button><i class="fa-solid fa-magnifying-glass"></i></button> -->
@@ -97,7 +94,22 @@
                         </div>
                     </div>
                 </div>
+            </div>
         </nav>
+
+        <nav class=" bg-dark"><!-- 2.component -->
+            <div class="offercontainer px-4">
+                <div class="row">
+                    <div class="col-12 d-flex flex-column justify-content-center align-item-center text-center "><!-- 5.column -->
+                        <div class="subcol text-white">
+                            <p> <span class="fw-bold">BUY 3, GET 30% </span> Save on perfect gifts for everyone on your list. <a href="#" class="text-white"> <span>Shop Now <i class="fa-solid fa-circle-arrow-right"></i></span> </a></p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+
         <section class="searchComponent"><!-- 2.component -->
             <div class="shop "><!-- 3.component container -->
                 <div class="row"><!-- 4.Row -->
@@ -108,12 +120,13 @@
                                 <br> ABOUT WARMTH.
                             </h1>
 
-                            <button>Shop Icons Collection</button>
+                            <button type="button" class="rounded-pill px-4 py-2 fs-5 fw-bold">Shop Icons Collection</button>
 
                         </div>
                     </div>
                 </div>
             </div>
+        </section>
     </header>
     <main><!-- 1.parent container -->
         <!-- <section class="trailvideocomponent"> 2.component -->
