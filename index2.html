@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Latest Collections</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .carousel {
+            position: relative;
+        }
+
+        .track {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+        }
+
+        .track::-webkit-scrollbar {
+            display: none;
+        }
+
+        .card {
+            flex: 0 0 25%;
+            /* 4 cards visible */
+            height: 500px;
+            scroll-snap-align: start;
+            position: relative;
+            color: #fff;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .caption {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(0, 0, 0, .7), transparent 60%);
+        }
+
+        .caption a {
+            color: #fff;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            border: none;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, .6);
+            color: #fff;
+            font-size: 26px;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .prev {
+            left: 10px;
+        }
+
+        .next {
+            right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Latest Collections</h2>
+
+    <div class="carousel">
+        <button class="arrow prev">‹</button>
+
+        <div class="track">
+            <div class="card">
+                <img src="https://picsum.photos/500/700?1" alt="">
+                <div class="caption">
+                    <p>Technical performance for first tracks, deep snow and beyond.</p>
+                    <a href="#">Shop Titanium Snow</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/500/700?2" alt="">
+                <div class="caption">
+                    <p>Made for crisp mornings, busy streets and everyday winter wear.</p>
+                    <a href="#">Shop Urban Puffers</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/500/700?3" alt="">
+                <div class="caption">
+                    <p>Layer up for chilly days, relaxed weekends and everything between.</p>
+                    <a href="#">Shop Casual Fleeces</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/500/700?4" alt="">
+                <div class="caption">
+                    <p>Step through winter with warmth, comfort and confident grip.</p>
+                    <a href="#">Shop Winter Boots</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/500/700?5" alt="">
+                <div class="caption">
+                    <p>Extra card so the arrows have something to scroll to.</p>
+                    <a href="#">Shop More</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="arrow next">›</button>
+    </div>
+
+    <script>
+        const track = document.querySelector('.track');
+        const card = document.querySelector('.card');
+
+        document.querySelector('.next').onclick = () =>
+            track.scrollBy({ left: card.offsetWidth });
+
+        document.querySelector('.prev').onclick = () =>
+            track.scrollBy({ left: -card.offsetWidth });
+    </script>
+
+</body>
+
+</html>
