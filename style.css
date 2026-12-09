@@ -84,6 +84,27 @@ h1 {
     background-color: #2596be;
 }
 
+#latestcollection {
+    overflow: hidden;
+}
+
+#latestcollection .row{
+    transform: translateX(-100px);
+    transition: transform 1s ease;
+    animation: moveImages 5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes moveImages {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-300px);
+    }
+}
+
 .ShopTitaniumBox,
 .ShopUrbanBox,
 .ShopCasualBox,
